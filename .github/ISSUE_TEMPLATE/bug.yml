@@ -1,0 +1,75 @@
+name: Bug 报告
+description: APIMes Studio 出错、崩溃或表现和预期不一致
+title: "[Bug] "
+labels: ["type:bug", "status:needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > [!CAUTION]
+        > **这是公开仓库，任何人都能看到你写的内容。**
+        > - **不要贴** API Key、Token、密码、账号、邮箱、手机号、订单号等任何密钥或账号信息。
+        > - 贴日志或截图前，**先打码**：遮住密钥、令牌、账号、邮箱和内部地址。
+        > - **付费、账号、退款、隐私问题请不要在这里提**，改走 APIMes Studio 里的工单反馈：点左侧边栏底部的「帮助」（问号图标）→「发送反馈」，登录后提交即为私密工单；也可以直接打开 https://www.apimes.com/tickets?new=1&category=studio 。
+        > - 发现安全漏洞请不要公开提 issue，见 [SECURITY.md](https://github.com/wtj-0527/apimes-studio-feedback/blob/main/SECURITY.md)。
+  - type: checkboxes
+    id: no-secrets
+    attributes:
+      label: 敏感信息确认
+      options:
+        - label: 我已确认内容里没有密钥、令牌、密码、账号、邮箱、手机号、订单号，日志和截图已打码。
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: APIMes Studio 版本
+      description: 桌面端在「设置」→「通用」的「检查更新」一栏能看到版本号；手机端可以在系统设置的应用信息里查看。
+      placeholder: 例如 1.4.2
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: 系统
+      multiple: true
+      options:
+        - macOS
+        - Windows
+        - Linux
+        - iOS
+        - Android
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 发生了什么？在哪个界面或功能里？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 一步一步写清楚怎样能再次出现这个问题。
+      placeholder: |
+        1. 打开 …
+        2. 点击 …
+        3. 看到 …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望行为
+      description: 你原本希望看到什么结果？
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志或截图（选填）
+      description: |
+        贴之前请先打码，去掉密钥、令牌、账号、邮箱和内部地址。带完整日志的问题更适合走应用内的工单反馈（「帮助」→「发送反馈」），那里是私密的，还能附带诊断信息。
+    validations:
+      required: false

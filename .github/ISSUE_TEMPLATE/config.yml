@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 付费、账号、退款、隐私问题 → APIMes 工单（私密）
+    url: https://www.apimes.com/tickets?new=1&category=studio
+    about: 不要在公开仓库里提。也可以在 APIMes Studio 里点左侧边栏底部「帮助」→「发送反馈」，登录后提交的就是私密工单。
+  - name: 安全漏洞 → 私下报告
+    url: https://github.com/wtj-0527/apimes-studio-feedback/security/advisories/new
+    about: 请通过 GitHub 私密漏洞报告提交，不要公开发 issue。
+  - name: Telegram 群
+    url: https://t.me/+wlPifeV52R00MTVl
+    about: 和其他用户交流使用经验。
