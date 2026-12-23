@@ -10,7 +10,7 @@ body:
         > **这是公开仓库，任何人都能看到你写的内容。**
         > - **不要贴** API Key、Token、密码、账号、邮箱、手机号、订单号等任何密钥或账号信息。
         > - 贴日志或截图前，**先打码**：遮住密钥、令牌、账号、邮箱和内部地址。
-        > - **付费、账号、退款、隐私问题请不要在这里提**，改走 APIMes Studio 里的工单反馈：点左侧边栏底部的「帮助」（问号图标）→「发送反馈」，登录后提交即为私密工单；也可以直接打开 https://www.apimes.com/tickets?new=1&category=studio 。
+        > - **付费、账号、退款、隐私问题请不要在这里提**，改走 APIMes Studio 里的工单反馈：点左侧边栏底部的「帮助」（问号图标）→「发送反馈」，选择「私密工单」并登录后提交；也可以直接打开 https://www.apimes.com/tickets?new=1&category=studio 。
         > - 发现安全漏洞请不要公开提 issue，见 [SECURITY.md](https://github.com/wtj-0527/apimes-studio-feedback/blob/main/SECURITY.md)。
   - type: checkboxes
     id: no-secrets
@@ -27,17 +27,12 @@ body:
       placeholder: 例如 1.4.2
     validations:
       required: true
-  - type: dropdown
-    id: os
+  - type: input
+    id: os-version
     attributes:
-      label: 系统
-      multiple: true
-      options:
-        - macOS
-        - Windows
-        - Linux
-        - iOS
-        - Android
+      label: 系统版本
+      description: 如果涉及多个系统，请用逗号分隔。
+      placeholder: 例如 macOS 27.1、Windows 11 (10.0.26100)、Ubuntu 24.04 LTS
     validations:
       required: true
   - type: textarea
